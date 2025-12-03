@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+/* Global CSS Variables for Perfume E-Commerce Theme */
+:root {
+    --color-bg-primary: #F5F1E6;      /* Creamy Off-White */
+    --color-accent-primary: #7B011E;  /* Rich Burgundy */
+    --color-text-dark: #2A2A2A;       /* Dark Charcoal */
+    --color-accent-gold: #B8860B;     /* Gold for luxury accents */
+    --color-white: #FFFFFF;            /* Pure White */
+}
+
+
+/* Typography - Headers use Playfair Display */
+h1, h2, h3, h4, h5, h6,
+.font-serif,
+.font-heading {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+}
+
+/* Light weight for elegance */
+.font-light {
+    font-weight: 300;
+}
+
+/* Medium for emphasis */
+.font-medium {
+    font-weight: 500;
+}
+
+@theme {
+    --color-primary: #7B011E;
+    --color-primary-dull: #5A0015;
+    --color-bg-primary: #F5F1E6;
+    --color-accent-gold: #B8860B;
+    --color-text-dark: #2A2A2A;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #fff !important;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  border-radius: 50%;
+}
+
+.swiper-pagination-bullet {
+  background: #fff !important;
+}
+
+.swiper-pagination-bullet-active {
+    background: #7B011E !important;
+}
+
+/* Button Styles */
+.btn-primary {
+    background-color: #7B011E;
+    color: #F5F1E6;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #5A0015;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(123, 1, 30, 0.3);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #7B011E;
+    border: 2px solid #7B011E;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #7B011E;
+    color: #F5F1E6;
+}
+
+/* Form Input Styles */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #7B011E;
+    box-shadow: 0 0 0 3px rgba(123, 1, 30, 0.1);
+}
+
+/* Elegant Section Dividers */
+.section-divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, #7B011E, transparent);
+    margin: 3rem 0;
+}
