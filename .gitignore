@@ -6,3 +6,6 @@ env/
 .env.development
 .env.test
 .env.production
+
+# Dependencies
+node_modules/
